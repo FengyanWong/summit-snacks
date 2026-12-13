@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff4da">
+<title>Summit Snacks · A red panda expedition</title>
+<link rel="icon" href="scout.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="trail.js"></script>
+<script defer src="game.js"></script>
+</head>
+<body>
+<header>
+<h1><svg viewBox="0 0 62 56" aria-hidden="true"><circle cx="41" cy="18" r="16" fill="#f9944e"/><g stroke="#143c35" stroke-width="3" stroke-linejoin="round"><path fill="#80ae79" d="M3 49L20 20l19 29Z"/><path fill="#267461" d="M13 49 34 9l24 40Z"/><path fill="#fff9df" d="M22 32l12-23 13 22-10-4-4 6-5-5Z"/></g></svg>Summit Snacks</h1>
+<nav>
+<a href="../../index.html" id="collection" hidden title="Collection" aria-label="Collection"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span>Collection</span></a>
+<button id="trails" aria-label="Trails" title="Trails"><svg viewBox="0 0 24 24"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2Zm6-2v16m6-14v16"/></svg><span>Trails</span></button>
+<button id="sound" aria-label="Sound" title="Sound" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 9h4l6-5v16l-6-5H3Z"/><path id="waves"/></svg></button>
+<button id="help" aria-label="How to play" title="How to play">?</button>
+</nav>
+</header>
+<main>
+<div class="journey">
+<div class="art">
+<svg id="map" viewBox="0 0 640 640" aria-label="Mountain trail" role="img">
+<image href="valley.svg" width="640" height="640"/>
+<g fill="none" stroke-linecap="round">
+<defs><path id="path" d="M110 550Q214 575 300 525C354 491 516 521 500 463S418 424 371 393C295 342 161 414 178 355S194 314 235 284Q270 253 384 235Q445 225 485 131"/></defs>
+<use href="#path" stroke="#6b432b" stroke-width="17"/>
+<use href="#path" stroke="#fff2bc" stroke-width="11"/>
+<use href="#path" stroke="#a55b39" stroke-width="3.6" stroke-dasharray="4 10"/>
+<use href="#path" id="hiked" stroke="#167e64" stroke-width="9"/>
+</g>
+<g id="posts"></g>
+<g transform="translate(485 131)" stroke="#342f26" stroke-width="4" stroke-linejoin="round">
+<path d="M0 0V-76" stroke-linecap="round"/><path d="M0-72Q18-80 32-72T62-72L51-56 62-40Q50-32 32-40T0-40Z" fill="#f75e37"/>
+<path d="M15-52l8-11 9 14" fill="#fff7ce" stroke="#fff7ce" stroke-width="2"/><circle cy="-78" r="5" fill="#ffcf65"/>
+</g>
+<g id="scout"><ellipse rx="49" ry="10" fill="#20393155"/><image href="scout.svg" x="-69" y="-130" width="138" height="138"/></g>
+</svg>
+<div id="route"></div>
+</div>
+<div class="stats">
+<div><span class="icon" data-icon="boot"></span><div>Distance<b id="miles"></b></div></div>
+<div><span class="icon" data-icon="berry"></span><div>Snacks<b id="food"></b></div></div>
+<div><span class="icon" data-icon="heart"></span><div>Energy<b id="energy"></b></div></div>
+</div>
+</div>
+<section aria-label="Plan your day">
+<div class="day"><h2>Day <span id="day">1</span> <small>of 7</small></h2><button id="weather" title="Weather guide"></button></div>
+<div id="forecast" aria-label="Seven-day forecast"></div>
+<div id="hint" role="status">Tap two dice to swap them.</div>
+<div id="slots">
+<button class="slot" data-slot="0"><span class="die"></span><span class="detail">Hike<small id="trail-note">1 mile per pip</small></span><span class="effect"></span></button>
+<button class="slot" data-slot="1"><span class="die"></span><span class="detail">Forage<small id="meal-note">Eat 3 snacks tonight</small></span><span class="effect"></span></button>
+<button class="slot" data-slot="2"><span class="die"></span><span class="detail">Shelter<small id="camp-note"></small></span><span class="effect"></span></button>
+</div>
+<div class="actions"><button id="reroll" title="Reroll one die for one snack"></button><button id="next">End day <span>→</span></button></div>
+</section>
+</main>
+<dialog id="modal" aria-labelledby="title"><button id="close" aria-label="Close">×</button><h2 id="title"></h2><div id="content"></div></dialog>
+<noscript>Enable JavaScript to play Summit Snacks.</noscript>
+</body>
+</html>

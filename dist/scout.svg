@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <title>A cheerful red panda hiking with a striped tail and a rolled blanket</title>
+  <defs>
+    <linearGradient id="russet" x1=".3" y1="0" x2=".65" y2="1">
+      <stop stop-color="#ffad51"/><stop offset=".45" stop-color="#ec6b31"/><stop offset="1" stop-color="#b53824"/>
+    </linearGradient>
+    <linearGradient id="cream" x1=".25" y1=".15" x2=".5" y2="1">
+      <stop stop-color="#fffce8"/><stop offset="1" stop-color="#ffdda2"/>
+    </linearGradient>
+    <linearGradient id="fur" x1=".2" y1="0" x2=".8" y2="1">
+      <stop stop-color="#784137"/><stop offset=".7" stop-color="#462632"/><stop offset="1" stop-color="#302132"/>
+    </linearGradient>
+    <linearGradient id="pack" x1=".2" y1=".1" x2=".7" y2="1">
+      <stop stop-color="#ffdf74"/><stop offset=".45" stop-color="#efa338"/><stop offset="1" stop-color="#b65524"/>
+    </linearGradient>
+    <linearGradient id="silk" x1=".4" y1=".2" x2=".6" y2="1">
+      <stop stop-color="#ff7533"/><stop offset=".4" stop-color="#f8341e"/><stop offset="1" stop-color="#bd1630"/>
+    </linearGradient>
+    <path id="tail" d="M81 114Q77 139 58 146C35 156 15 143 8 123 3 109 4 93 11 87 17 81 23 85 25 94 28 109 39 117 49 116 62 114 67 107 81 114Z"/>
+    <clipPath id="rings">
+      <path d="M81 114Q77 139 58 146C35 156 15 143 8 123 3 109 4 93 11 87 17 81 23 85 25 94 28 109 39 117 49 116 62 114 67 107 81 114Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#34202a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- The tail curls up behind the pack. -->
+    <use href="#tail" fill="url(#russet)"/>
+    <g clip-path="url(#rings)" stroke="none">
+      <path fill="#80322a" d="M53 109Q72 139 49 155L33 151Q56 141 43 111ZM35 109Q42 134 19 143L11 134Q31 125 25 103ZM30 95Q23 117 2 121L1 110Q15 108 22 94Z"/>
+      <path fill="#ffe299" d="M-1 103Q14 105 27 94L21 78H-3Z"/>
+      <path fill="#6a2135" opacity=".4" d="M2 117Q25 148 49 134T86 112V160H1Z"/>
+      <path fill="none" stroke="#ffd073" stroke-width="3" d="M9 109Q12 135 31 141"/>
+    </g>
+    <use href="#tail" fill="none"/>
+
+    <!-- Far paw, pole, and planted foot. -->
+    <path fill="url(#fur)" d="M109 99Q121 93 134 106L151 95 158 106Q143 132 126 127L108 120Z"/>
+    <path fill="#d99241" d="M164 76 170 77 156 164 152 164Z" stroke-width="2.7"/>
+    <path fill="#ffdf87" d="m164 82 3 1-3 15-3-2Z" stroke="none"/>
+    <path fill="#44313a" d="m152 153 6 2-3 13-4 1Z" stroke-width="2.3"/>
+    <path d="m148 154 14 3" fill="none"/>
+    <path fill="#674032" d="M157 91 162 70Q164 64 171 66 178 68 175 74L166 95Z"/>
+    <path fill="#ffbf52" stroke="none" d="M162 78 164 72Q165 68 170 69L173 71Q168 70 167 74L166 79Z"/>
+    <path d="m161 83 8 3m-9 2 7 3" fill="none" stroke="#301d29" stroke-width="2"/>
+    <path fill="url(#fur)" d="M144 105Q144 96 151 93 157 87 164 93 171 98 165 105L161 111Q152 115 144 109"/>
+    <path d="M155 94Q160 98 157 101L151 102M161 105 166 106M164 100 167 101" fill="none" stroke-width="2.2"/>
+    <path d="M147 100Q147 96 153 95" fill="none" stroke="#a06142" stroke-width="2.2"/>
+
+    <path fill="url(#fur)" d="M93 122Q113 118 120 130L131 150 114 159 95 145Z"/>
+    <g transform="rotate(-12 121 156)">
+      <path fill="#a94b2b" d="M107 147 125 144Q129 145 130 153L137 154Q145 155 144 164L110 166Z"/>
+      <path d="M114 151 127 149 128 155 118 159Z" fill="#ee9236" stroke="none"/>
+      <path d="m122 154 8-3m-5 7 7-3" fill="none" stroke="#ffe796" stroke-width="2.4"/>
+      <path fill="#362532" d="M110 162H144Q147 165 143 169H110Z" stroke-width="2.5"/>
+      <path d="M114 165H142" stroke="#91533a" stroke-width="1.8"/>
+    </g>
+    <!-- Pack with an outside pocket, rolled blanket and webbing. -->
+    <path fill="url(#pack)" d="M45 64 81 60 92 101 78 126 47 124Q37 123 35 113L31 84Q29 69 45 64Z"/>
+    <path d="M49 77 69 74 72 116 52 119Z" fill="#ae5929" stroke="none"/>
+    <path fill="#e7892b" d="M39 82 54 80Q60 81 61 88L62 114Q59 120 48 119L36 117 32 92Q31 83 39 82Z" stroke-width="2.7"/>
+    <path fill="url(#pack)" d="M33 85Q38 80 55 80L59 90Q52 97 34 94Z" stroke-width="2.4"/>
+    <path fill="#75422a" d="M42 93 49 92 51 107 44 108Z" stroke-width="1.7"/>
+    <path fill="#ffdc65" d="M42 96 50 95 51 100 43 101Z" stroke-width="1.6"/>
+    <path d="M36 99 38 111Q39 114 45 114" stroke="#ffbc50" stroke-width="2" fill="none"/>
+    <g transform="rotate(-10 51 65)">
+      <path fill="#297d76" d="M39 52H72Q82 53 82 65T72 77H39Z"/>
+      <path d="M40 55H73L78 62H43Z" fill="#72c2a0" stroke="none"/>
+      <path d="M53 53Q61 61 55 76H62Q69 63 61 53Z" fill="#aa552d" stroke-width="2.1"/>
+      <ellipse cx="39" cy="64.5" rx="12" ry="12.5" fill="#a1d5a9"/>
+      <path d="M38 64Q38 61 41 62 45 64 42 68 38 72 34 67 30 59 39 57 49 56 49 68" stroke="#246063" stroke-width="2.6" fill="none"/>
+    </g>
+
+    <!-- Trunk and the near leg. -->
+    <path fill="url(#fur)" d="M78 78 112 82Q120 89 122 107L123 119Q124 132 109 141 91 152 70 139 58 130 63 109Z"/>
+    <path fill="#9d4128" stroke="none" d="M80 89Q94 88 107 94 80 96 89 124L81 133 66 120Z"/>
+    <path fill="url(#fur)" d="M77 123Q60 122 58 135L53 153 68 162Q85 149 91 137"/>
+    <path fill="#603333" stroke="none" d="M82 141Q77 149 69 151L59 144 65 133Z"/>
+    <g transform="rotate(17 62 155)">
+      <path d="M49 145Q55 142 67 145L67 152Q78 153 80 161L49 163Z" fill="#a94b2b"/>
+      <path fill="#ed943d" stroke="none" d="M51 149H65L68 155 56 160H51Z"/>
+      <path d="M47 160 80 159Q83 163 80 166L49 167Q46 166 47 160Z" fill="#34212e" stroke-width="2.7"/>
+      <path d="m51 163 27-1" stroke="#945135" stroke-width="1.8"/>
+      <path d="m61 151 6-2m-3 6 6-2" stroke="#ffe796" stroke-width="2.4"/>
+    </g>
+    <path fill="url(#pack)" d="M76 80Q93 78 104 96L96 117 87 111Q86 100 71 96Z"/>
+    <path fill="url(#fur)" d="M90 107Q91 120 75 130 69 140 57 135 46 128 55 119L63 114Q66 94 79 96 86 97 90 107Z"/>
+    <path d="M57 124Q60 121 66 121L73 109Q76 103 82 102" stroke="#a75d39" stroke-width="3.1" fill="none"/>
+    <path d="M56 131 59 128M61 135 64 131M68 136 70 132" stroke-width="2"/>
+    <path fill="#ffb133" d="M89 115 99 110 102 118 92 123Z" stroke-width="2.2"/>
+
+    <!-- The scarf flutters behind the neck. -->
+    <path fill="url(#silk)" d="M88 79Q64 91 47 75 57 95 72 93L65 102Q84 99 91 89Z" stroke-width="3"/>
+    <path fill="url(#silk)" d="M72 75 128 80Q132 88 118 119L95 100Q77 97 72 75Z"/>
+    <path d="M83 88 116 102 121 91 107 88Z" fill="#b31f2e" stroke="none"/>
+    <path d="m99 99 18 15 5-13" fill="none" stroke="#ff9a40" stroke-width="2.5"/>
+    <path d="M69 88Q66 82 72 79L82 87Q76 95 69 88Z" fill="#f44921" stroke-width="2.5"/>
+
+    <!-- The face turns towards the trail. -->
+    <g transform="rotate(-6 107 56)">
+      <path d="M115 27Q122 8 139 8 151 16 144 43Z" fill="url(#cream)"/>
+      <path d="M124 28Q129 16 137 15 142 17 140 33Z" fill="#6e3230" stroke="none"/>
+      <path fill="url(#russet)" d="M74 37Q88 22 103 22L100 17Q110 17 115 22L118 18 122 24Q143 28 149 50L156 57 152 60 157 67 151 68C146 85 126 94 104 93Q78 93 65 77L58 75 63 70 55 67 62 62Q60 47 74 37Z"/>
+      <path fill="#ffcc75" stroke="none" d="M91 29Q100 25 109 25L105 20Q114 23 116 27L119 24Q132 29 138 36 117 25 91 29Z"/>
+      <path d="M96 29Q84 9 66 11 58 24 67 50" fill="url(#cream)"/>
+      <path d="M86 31Q80 20 70 19 67 30 73 39Z" fill="#74352e" stroke="none"/>
+      <path d="M81 33 74 27 76 34 72 33 74 39Z" fill="#e47d4c" stroke="none"/>
+      <path fill="#a83b27" stroke="none" d="M67 49 72 52 69 56 85 55Q91 40 106 47L112 54Q116 68 125 67L130 51Q136 43 145 49L150 61 141 78Q128 95 98 89L73 77Z"/>
+      <path fill="#ffe4aa" stroke="none" d="M64 60Q71 59 74 54L73 50 84 55 81 62 100 74 117 68 147 58 150 62 149 71Q136 92 106 91 79 90 68 75L63 74 69 69 61 66Z"/>
+      <path fill="url(#cream)" stroke="none" d="M69 67 76 63 74 59Q85 61 88 69L106 73 127 64 148 59 145 73Q132 87 109 87 89 87 80 77L75 75 79 73Z"/>
+      <path fill="#fff8d8" stroke="none" d="M87 44Q89 33 101 37 104 40 100 42 93 42 87 46ZM130 38Q134 33 141 40L141 44Q137 42 131 42Z"/>
+      <ellipse cx="98" cy="57" rx="6.2" ry="8.4" fill="#291b25" stroke="none"/>
+      <ellipse cx="138" cy="55" rx="5.1" ry="7.6" fill="#291b25" stroke="none"/>
+      <g fill="#fffde7" stroke="none">
+        <circle cx="100" cy="54" r="2.25"/><circle cx="139" cy="52" r="1.95"/>
+      </g>
+      <path fill="#ff9a68" stroke="none" d="M82 67Q89 64 94 69 88 73 82 67ZM140 66Q144 62 149 64 146 69 140 66Z"/>
+      <path fill="#fffbdd" stroke="none" d="M102 73Q103 66 113 62 120 51 130 60 141 61 142 70L133 78 115 81Z"/>
+      <path fill="#521d2d" stroke-width="2.5" d="M109 71Q117 74 123 69 128 73 135 69 133 81 123 82 114 82 109 71Z"/>
+      <path fill="#ff8164" stroke="none" d="M116 78Q122 73 130 77 124 84 116 78Z"/>
+      <path d="M123 65V70" fill="none" stroke-width="2.6"/>
+      <path fill="#301c26" stroke="none" d="M115 60Q117 57 125 57 134 57 132 61 129 67 123 67 117 66 115 60Z"/>
+      <path d="m120 60 5-.5" stroke="#926153" stroke-width="1.8"/>
+    </g>
+  </g>
+</svg>
